@@ -1,0 +1,141 @@
+Using device: cpu
+Epoch 1/50: 100%|████| 4/4 [00:33<00:00,  8.39s/batch, loss=0.236]
+Epoch 1, Train Loss: 0.2416, Val Loss: 0.2459
+Saved best model
+Epoch 2/50: 100%|███████████████| 4/4 [00:33<00:00,  8.30s/batch, loss=0.214]
+Epoch 2, Train Loss: 0.2173, Val Loss: 0.2468
+Epoch 3/50: 100%|███████████████| 4/4 [00:32<00:00,  8.20s/batch, loss=0.188]
+Epoch 3, Train Loss: 0.1980, Val Loss: 0.2435
+Saved best model
+Epoch 4/50: 100%|███████████████| 4/4 [00:33<00:00,  8.27s/batch, loss=0.177]
+Epoch 4, Train Loss: 0.1829, Val Loss: 0.2345
+Saved best model
+Epoch 5/50: 100%|███████████████| 4/4 [00:32<00:00,  8.23s/batch, loss=0.171]
+Epoch 5, Train Loss: 0.1697, Val Loss: 0.2204
+Saved best model
+Epoch 6/50: 100%|███████████████| 4/4 [00:32<00:00,  8.24s/batch, loss=0.142]
+Epoch 6, Train Loss: 0.1551, Val Loss: 0.2021
+Saved best model
+Epoch 7/50: 100%|███████████████| 4/4 [00:32<00:00,  8.24s/batch, loss=0.164]
+Epoch 7, Train Loss: 0.1516, Val Loss: 0.1834
+Saved best model
+Epoch 8/50: 100%|███████████████| 4/4 [00:32<00:00,  8.18s/batch, loss=0.156]
+Epoch 8, Train Loss: 0.1439, Val Loss: 0.1661
+Saved best model
+Epoch 9/50: 100%|███████████████| 4/4 [00:32<00:00,  8.18s/batch, loss=0.132]
+Epoch 9, Train Loss: 0.1341, Val Loss: 0.1546
+Saved best model
+Epoch 10/50: 100%|██████████████| 4/4 [00:32<00:00,  8.18s/batch, loss=0.121]
+Epoch 10, Train Loss: 0.1264, Val Loss: 0.1439
+Saved best model
+Epoch 11/50: 100%|██████████████| 4/4 [03:27<00:00, 51.76s/batch, loss=0.129]
+Epoch 11, Train Loss: 0.1263, Val Loss: 0.1258
+Saved best model
+Epoch 12/50: 100%|██████████████| 4/4 [00:32<00:00,  8.16s/batch, loss=0.116]
+Epoch 12, Train Loss: 0.1186, Val Loss: 0.1171
+Saved best model
+Epoch 13/50: 100%|██████████████| 4/4 [00:32<00:00,  8.19s/batch, loss=0.105]
+Epoch 13, Train Loss: 0.1119, Val Loss: 0.1107
+Saved best model
+Epoch 14/50: 100%|██████████████| 4/4 [00:33<00:00,  8.38s/batch, loss=0.114]
+Epoch 14, Train Loss: 0.1110, Val Loss: 0.1066
+Saved best model
+Epoch 15/50: 100%|██████████████| 4/4 [00:33<00:00,  8.26s/batch, loss=0.114]
+Epoch 15, Train Loss: 0.1083, Val Loss: 0.1025
+Saved best model
+Epoch 16/50: 100%|██████████████| 4/4 [00:33<00:00,  8.38s/batch, loss=0.104]
+Epoch 16, Train Loss: 0.1068, Val Loss: 0.1002
+Saved best model
+Epoch 17/50: 100%|██████████████| 4/4 [00:32<00:00,  8.24s/batch, loss=0.123]
+Epoch 17, Train Loss: 0.1093, Val Loss: 0.0989
+Saved best model
+Epoch 18/50: 100%|██████████████| 4/4 [00:33<00:00,  8.32s/batch, loss=0.118]
+Epoch 18, Train Loss: 0.1060, Val Loss: 0.0965
+Saved best model
+Epoch 19/50: 100%|██████████████| 4/4 [00:33<00:00,  8.43s/batch, loss=0.109]
+Epoch 19, Train Loss: 0.1058, Val Loss: 0.1015
+Epoch 20/50: 100%|██████████████| 4/4 [00:33<00:00,  8.42s/batch, loss=0.108]
+Epoch 20, Train Loss: 0.0996, Val Loss: 0.0957
+Saved best model
+Epoch 21/50: 100%|██████████████| 4/4 [00:33<00:00,  8.48s/batch, loss=0.107]
+Epoch 21, Train Loss: 0.0969, Val Loss: 0.0940
+Saved best model
+Epoch 22/50: 100%|█████████████| 4/4 [00:33<00:00,  8.31s/batch, loss=0.0961]
+Epoch 22, Train Loss: 0.0962, Val Loss: 0.0937
+Saved best model
+Epoch 23/50: 100%|█████████████| 4/4 [00:33<00:00,  8.29s/batch, loss=0.0913]
+Epoch 23, Train Loss: 0.0923, Val Loss: 0.0921
+Saved best model
+Epoch 24/50: 100%|█████████████| 4/4 [00:33<00:00,  8.29s/batch, loss=0.0912]
+Epoch 24, Train Loss: 0.0917, Val Loss: 0.0898
+Saved best model
+Epoch 25/50: 100%|██████████████| 4/4 [00:33<00:00,  8.29s/batch, loss=0.102]
+Epoch 25, Train Loss: 0.0949, Val Loss: 0.0887
+Saved best model
+Epoch 26/50: 100%|█████████████| 4/4 [00:33<00:00,  8.35s/batch, loss=0.0904]
+Epoch 26, Train Loss: 0.0932, Val Loss: 0.0891
+Epoch 27/50: 100%|██████████████| 4/4 [00:33<00:00,  8.36s/batch, loss=0.092]
+Epoch 27, Train Loss: 0.0893, Val Loss: 0.0899
+Epoch 28/50: 100%|█████████████| 4/4 [00:33<00:00,  8.33s/batch, loss=0.0863]
+Epoch 28, Train Loss: 0.0868, Val Loss: 0.0874
+Saved best model
+Epoch 29/50: 100%|██████████████| 4/4 [00:33<00:00,  8.39s/batch, loss=0.084]
+Epoch 29, Train Loss: 0.0836, Val Loss: 0.0855
+Saved best model
+Epoch 30/50: 100%|█████████████| 4/4 [00:33<00:00,  8.39s/batch, loss=0.0864]
+Epoch 30, Train Loss: 0.0845, Val Loss: 0.0838
+Saved best model
+Epoch 31/50: 100%|█████████████| 4/4 [00:33<00:00,  8.47s/batch, loss=0.0866]
+Epoch 31, Train Loss: 0.0867, Val Loss: 0.0830
+Saved best model
+Epoch 32/50: 100%|█████████████| 4/4 [00:34<00:00,  8.52s/batch, loss=0.0844]
+Epoch 32, Train Loss: 0.0839, Val Loss: 0.0817
+Saved best model
+Epoch 33/50: 100%|█████████████| 4/4 [00:33<00:00,  8.41s/batch, loss=0.0784]
+Epoch 33, Train Loss: 0.0810, Val Loss: 0.0811
+Saved best model
+Epoch 34/50: 100%|███████████████| 4/4 [00:33<00:00,  8.49s/batch, loss=0.0828]
+Epoch 34, Train Loss: 0.0805, Val Loss: 0.0805
+Saved best model
+Epoch 35/50: 100%|███████████████| 4/4 [00:34<00:00,  8.58s/batch, loss=0.0822]
+Epoch 35, Train Loss: 0.0805, Val Loss: 0.0797
+Saved best model
+Epoch 36/50: 100%|███████████████| 4/4 [00:33<00:00,  8.49s/batch, loss=0.0895]
+Epoch 36, Train Loss: 0.0791, Val Loss: 0.0771
+Saved best model
+Epoch 37/50: 100%|███████████████| 4/4 [00:34<00:00,  8.58s/batch, loss=0.0861]
+Epoch 37, Train Loss: 0.0794, Val Loss: 0.0765
+Saved best model
+Epoch 38/50: 100%|███████████████| 4/4 [00:33<00:00,  8.49s/batch, loss=0.0826]
+Epoch 38, Train Loss: 0.0786, Val Loss: 0.0756
+Saved best model
+Epoch 39/50: 100%|███████████████| 4/4 [00:33<00:00,  8.36s/batch, loss=0.0822]
+Epoch 39, Train Loss: 0.0767, Val Loss: 0.0756
+Epoch 40/50: 100%|███████████████| 4/4 [00:33<00:00,  8.42s/batch, loss=0.0701]
+Epoch 40, Train Loss: 0.0728, Val Loss: 0.0723
+Saved best model
+Epoch 41/50: 100%|███████████████| 4/4 [00:34<00:00,  8.57s/batch, loss=0.0789]
+Epoch 41, Train Loss: 0.0738, Val Loss: 0.0729
+Epoch 42/50: 100%|███████████████| 4/4 [00:33<00:00,  8.42s/batch, loss=0.0777]
+Epoch 42, Train Loss: 0.0742, Val Loss: 0.0728
+Epoch 43/50: 100%|███████████████| 4/4 [00:33<00:00,  8.43s/batch, loss=0.0739]
+Epoch 43, Train Loss: 0.0727, Val Loss: 0.0735
+Epoch 44/50: 100%|███████████████| 4/4 [00:33<00:00,  8.36s/batch, loss=0.0629]
+Epoch 44, Train Loss: 0.0699, Val Loss: 0.0715
+Saved best model
+Epoch 45/50: 100%|███████████████| 4/4 [00:33<00:00,  8.30s/batch, loss=0.0702]
+Epoch 45, Train Loss: 0.0691, Val Loss: 0.0683
+Saved best model
+Epoch 46/50: 100%|███████████████| 4/4 [00:33<00:00,  8.32s/batch, loss=0.0765]
+Epoch 46, Train Loss: 0.0708, Val Loss: 0.0675
+Saved best model
+Epoch 47/50: 100%|███████████████| 4/4 [00:33<00:00,  8.29s/batch, loss=0.0766]
+Epoch 47, Train Loss: 0.0693, Val Loss: 0.0686
+Epoch 48/50: 100%|███████████████| 4/4 [00:33<00:00,  8.26s/batch, loss=0.0721]
+Epoch 48, Train Loss: 0.0699, Val Loss: 0.0678
+Epoch 49/50: 100%|███████████████| 4/4 [01:07<00:00, 16.92s/batch, loss=0.0765]
+Epoch 49, Train Loss: 0.0680, Val Loss: 0.0654
+Saved best model
+Epoch 50/50: 100%|███████████████| 4/4 [00:33<00:00,  8.42s/batch, loss=0.0697]
+Epoch 50, Train Loss: 0.0662, Val Loss: 0.0639
+Saved best model
